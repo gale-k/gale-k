@@ -2,7 +2,7 @@
 
 **Software developer · Computer Science MSci · Lancaster University**
 
-I'm a final-year integrated Master's student with first-class undergraduate results, graduating in July 2027. I enjoy building applications, designing reliable data models and working through technically challenging problems.
+I'm a final-year integrated Master's student with first-class undergraduate results, graduating in July 2027. I enjoy building applications, designing reliable data models, and working through technically challenging problems.
 
 My independent projects focus on native Apple development, but my experience also spans Java application development and computational research in Python. I'm looking for graduate software engineering opportunities from summer 2027.
 
@@ -12,11 +12,11 @@ My independent projects focus on native Apple development, but my experience als
 
 ### [Sipped](https://github.com/gale-k/Sipped)
 
-An energy drink collection and caffeine tracker with personalised rating analytics, barcode lookup and data recovery workflows.
+An energy drink collection and caffeine tracker with personalised rating analytics, barcode lookup, and data recovery workflows.
 
-[![Sipped application showcase: collection, taste analytics and restore preview. Simulator captures with sample data.](assets/sipped-showcase.png)](https://github.com/gale-k/Sipped)
+[![Sipped application showcase: collection, taste analytics, and restore preview. Simulator captures with sample data.](assets/sipped-showcase.png)](https://github.com/gale-k/Sipped)
 
-- Versioned database migrations, private cloud synchronisation and concurrent edit handling.
+- Versioned database migrations, private cloud synchronisation, and concurrent edit handling.
 - Validated ZIP backup and restore with recovery checkpoints.
 - Barcode lookup, request caching and cancellation, alongside automated unit and UI tests.
 
@@ -24,13 +24,13 @@ An energy drink collection and caffeine tracker with personalised rating analyti
 
 ### [Tally](https://github.com/gale-k/Tally)
 
-A food, drink and nutrition tracker that separates reusable serving templates from historical consumption records.
+A food, drink, and nutrition tracker that separates reusable serving templates from historical consumption records.
 
-[![Tally application showcase: daily nutrition, serving preview and nutrition trends. Simulator captures with sample data.](assets/tally-showcase.png)](https://github.com/gale-k/Tally)
+[![Tally application showcase: daily nutrition, serving preview, and nutrition trends. Simulator captures with sample data.](assets/tally-showcase.png)](https://github.com/gale-k/Tally)
 
 - SwiftData library and HealthKit-backed consumption history, preserving previous logs when templates change.
 - Selective CloudKit synchronisation using CKSyncEngine and versioned JSON import/export.
-- Fractional serving calculations, accessible charts and explicit handling of unknown, zero and estimated values.
+- Fractional serving calculations, accessible charts, and explicit handling of unknown, zero, and estimated values.
 
 **Stack:** Swift, SwiftUI, SwiftData, HealthKit, CloudKit, Swift Charts
 
@@ -39,7 +39,7 @@ A food, drink and nutrition tracker that separates reusable serving templates fr
 | Project | Overview | Technologies |
 | --- | --- | --- |
 | [Quantum Reference Frame Attention](https://github.com/gale-k/QRF) | Research begun during an EPSRC-funded internship and continued in my undergraduate dissertation. Designed and evaluated a relational quantum attention mechanism in simulation. | Python, Qiskit |
-| Interactive Vector Drawing System | Java graphics editor developed in a seven-person team, supporting shape manipulation, undo/redo and file export. First-class project grade (19.5/24). | Java, Swing, XML |
+| Interactive Vector Drawing System | Java graphics editor developed in a seven-person team, supporting shape manipulation, undo/redo, and file export. First-class project grade (19.5/24). | Java, Swing, XML |
 | [Social Networks](https://github.com/gale-k/PartI-SummerProject) | Undergraduate Java coursework in social network analysis. | Java |
 
 ## Technical skills
