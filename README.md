@@ -1,4 +1,4 @@
-# Hi, I'm Kai Gale
+# I'm Kai Gale
 
 **Software developer · Computer Science MSci · Lancaster University**
 
